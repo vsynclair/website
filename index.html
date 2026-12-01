@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>morrie's corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+    <script src="assets/scripts/lastfm.js" defer></script>
+    <script src="https://keepandroidopen.org/banner.js?size=mini" defer></script>
+</head>
+    <body>
+    <div class="white">
+        <div class="squares">
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+        </div>
+    </div>
+
+    <div id="header">
+        <p>morrie's corner</p>
+        <div id="user">
+            <p><i>not complete but forever evolving</i></p>
+        </div>
+    </div>
+
+    <div id="sections">
+        <div class="big" id="about-tile">
+            <p>About</p>
+        </div>
+
+        <div class="vsmall">
+            <img src="assets/image/Transgender.png" alt="Transgender flag">
+            <a class="tile-link" href="https://en.pronouns.page/terminology#transfem" target="_blank" rel="noopener" aria-label="Transfem"></a>
+        </div>
+
+        <div class="vsmall">
+            <img src="assets/image/progress_pride_flag.png" alt="Pride flag">
+            <a class="tile-link" href="https://en.pronouns.page/terminology#progress" target="_blank" rel="noopener" aria-label="Progress Pride"></a>
+        </div>
+
+        <div class="vsmall">
+            <img src="assets/image/Sapphic.png" alt="Sapphic flag">
+            <a class="tile-link" href="https://en.pronouns.page/terminology#sapphic" target="_blank" rel="noopener" aria-label="Sapphic"></a>
+        </div>
+
+        <div class="vsmall">
+            <img src="assets/image/blm.png" alt="Black Lives Matter flag">
+            <a class="tile-link" href="https://blacklivesmatter.com" target="_blank" rel="noopener" aria-label="Black Lives Matter"></a>
+        </div>
+
+        <div class="small">
+            <iframe width="100%" height="100%" style="border:none" src="https://nvlk.dimden.dev/" name="neolink"></iframe>
+        </div>
+
+        <div class="small">
+            <img src="assets/image/ilmgf.jpg" alt="I LOVE MY GIRLFRIEND">
+        </div>
+
+        <div class="big">
+            <div id="listening"></div>
+            <a class="tile-link" href="https://last.fm/user/soulacid" target="_blank" rel="noopener" aria-label="My Last.fm profile"></a>
+        </div>
+
+        <div class="big codeberg">
+             <a class="tile-link" href="https://codeberg.org/vsynclair" target="_blank" aria-label="Codeberg"></a>
+            <p>Codeberg</p>
+        </div>
+
+
+<div class="small weather-tile">
+    <a class="weatherwidget-io"
+       href="https://forecast7.com/en/n25d4830d97/nelspruit/"
+       data-font="Open Sans"
+       data-icons="Climacons Animated"
+       data-mode="Current"
+       data-theme="pure">
+       Nelspruit, South Africa
+    </a>
+
+    <script>
+        !function(d,s,id){
+            var js,fjs=d.getElementsByTagName(s)[0];
+            if(!d.getElementById(id)){
+                js=d.createElement(s);
+                js.id=id;
+                js.src='https://weatherwidget.io/js/widget.min.js';
+                fjs.parentNode.insertBefore(js,fjs);
+            }
+        }(document,'script','weatherwidget-io-js');
+    </script>
+</div>
+
+    </div>
+    <div id="about-panel" aria-hidden="true">
+    <button id="about-close" aria-label="Close about panel">&times;</button>
+    <h2>About</h2>
+    <p>heyaaa im morrie, the style of this page is all over the place <i>(i know)</i> but i work hard on this almost every single day till its just right!</p>
+</div>
+
+    <div id="badge">
+        <a href="https://notbyai.fyi/not-by-ai-90-rule" target="_blank" rel="noopener" aria-label="Developed by a Human, Not by AI">
+            <img src="assets/image/Developed-By-a-Human-Not-By-AI-Badge-white@2x.png" alt="Developed by a human, not by AI badge" width="200">
+        </a>
+        <p>This content follows the <a href='https://notbyai.fyi/not-by-ai-90-rule'>Not By AI 90% Rule </a>
+    </div>
+
+        <script>
+    const aboutTile = document.getElementById('about-tile');
+    const aboutPanel = document.getElementById('about-panel');
+    const aboutClose = document.getElementById('about-close');
+
+    function setAbout(open) {
+        aboutPanel.classList.toggle('open', open);
+        aboutPanel.setAttribute('aria-hidden', String(!open));
+    }
+
+    aboutTile.addEventListener('click', () => setAbout(true));
+    aboutClose.addEventListener('click', () => setAbout(false));
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setAbout(false);
+    });
+</script>
+
+<div id="alter">
+    <a href="https://keepandroidopen.org/">
+    <img id="altered" src="assets/image/altered-deal.png" width="250" alt="KeepAndroidOpen.org badge which reads 'IM ALTERING THE DEAL. Pray I don't alter it any further.'">
+</a>
+</div>
+</body>
+</html>
