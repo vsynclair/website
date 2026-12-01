@@ -16,4 +16,4 @@ jobs:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
           nekoweb-domain: 'morrie.nekoweb.org'
           nekoweb-username: 'morrie'
-          directory: 'public'
+          directory: '.'
